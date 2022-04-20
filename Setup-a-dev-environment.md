@@ -17,4 +17,13 @@ Once the installation is complete, issue the following commands:
 This will add homebrew to your zsh profile script, and initialize it for use in this session.
 
 
-* [[Setting up iTerm2]]
+### Setting up iTerm2
+
+#### Install iTerm2 using homebrew:
+Once you finish [[installing homebrew]], you should install iTerm2 and use it instead of the default Terminal installed on your MacOS.
+
+To do so, issue the following command:
+
+    brew install --cask iterm2
+
+#### _Configure iTerm2_
