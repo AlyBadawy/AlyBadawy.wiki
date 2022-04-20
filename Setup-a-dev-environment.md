@@ -16,6 +16,7 @@ Once the installation is complete, issue the following commands:
 
 This will add homebrew to your zsh profile script, and initialize it for use in this session.
 
+***
 
 ### Setting up iTerm2
 
@@ -26,4 +27,4 @@ To do so, issue the following command:
 
     brew install --cask iterm2
 
-#### _Configure iTerm2_
+**_Configure iTerm2_**
