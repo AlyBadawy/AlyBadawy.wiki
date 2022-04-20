@@ -2,4 +2,4 @@ This is my playbook for setting up a web development on my MacOS computer (Apple
 ***
 
 * [[Installing Homebrew]]
-* [[[[Setting up iTerm2]]
+* [[Setting up iTerm2]]
