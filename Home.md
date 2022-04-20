@@ -2,4 +2,4 @@
 
 * [[Setup a dev environment]]
   * [[Installing Homebrew]]
-  * [[setting up iTerm2]]
+  * [[Setting up iTerm2]]
